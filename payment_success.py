@@ -1,6 +1,8 @@
 import csv
 import os
 
+import utils.transport
+import utils.session
 csv_file = 'plates_log.csv'
 
 def mark_payment_success(plate_number):
